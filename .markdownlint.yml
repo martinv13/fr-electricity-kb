@@ -1,0 +1,8 @@
+default: true
+MD013: false   # Longueur de ligne — contraignant pour le contenu technique
+MD033: false   # HTML inline — utilisé par MkDocs Material (admonitions, etc.)
+MD041: false   # Première ligne H1 — certaines pages ont du frontmatter YAML
+MD060: false   # Table column style — séparateurs |---| sans espaces, style courant
+MD046: false   # Code block style — admonitions MkDocs (contenu indenté) + diagrammes fencés
+MD024:         # Titres dupliqués : autorisés entre sections sœurs différentes
+  siblings_only: true

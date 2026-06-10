@@ -1,0 +1,7 @@
+nav:
+  - Accueil: index.md
+  - Agrégation: agregation
+  - Fourniture: fourniture
+  - Référentiel: referentiel
+  - Sources: sources
+  - Changelog: changelog

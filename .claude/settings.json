@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "qmd": {
+      "command": "qmd",
+      "args": ["mcp"]
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(qmd*)",
+      "Bash(source ~/.nvm/nvm.sh && qmd*)",
+      "Bash(python3 scripts/qmd_parse.py *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ ! -f .claude/init.local ]; then echo '{\"systemMessage\":\"⚠️  Environnement non initialisé — demander à Claude de le faire.\"}'; else echo '{\"systemMessage\":\"✅ Prêt !\"}'; fi"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash(git push*)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -cn '{\"systemMessage\":\"Rappel KB : avez-vous lancé /lint-kb ?\",\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"additionalContext\":\"Avant ce git push : proposer /lint-kb si pas encore exécuté sur cette branche.\"}}'",
+            "statusMessage": "Vérification lint-kb…"
+          }
+        ]
+      }
+    ]
+  }
+}

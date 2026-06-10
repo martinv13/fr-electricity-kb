@@ -1,0 +1,15 @@
+title: Processus
+nav:
+  - index.md
+  - Développement commercial: developpement-commercial.md
+  - Pricing: pricing.md
+  - Gestion de périmètre: gestion-perimetre.md
+  - Calcul des écarts: calcul-des-ecarts.md
+  - Prévisions court terme: previsions-court-terme.md
+  - Équilibrage J-1: equilibrage-da.md
+  - Équilibrage infrajournalier: equilibrage-ij.md
+  - Pilotage des arrêts prix négatifs: pilotage-arrets-prix-negatifs.md
+  - Dépôt des offres MA: depot-offres-ma.md
+  - Activations sur le MA: activations-ma.md
+  - Facturation: facturation.md
+  - Pilotage & marge: pilotage-marge.md

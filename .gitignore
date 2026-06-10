@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# MkDocs
+site/
+
+# Environnement
+.env
+
+# Rapports lint (locaux)
+lint-report-*.md
+
+# Marqueur d'initialisation locale (non partagé)
+.claude/init.local
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fichiers de test de post-traitement
+sources/rte-regles-marche/md/test/
